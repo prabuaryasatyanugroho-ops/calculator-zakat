@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator Zakat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="calculator">
+        <h1> Calculator Zakat Mal </h1>
+        <div id="rincianzakat">
+            <div class="input-box">
+                <label >Rumah Selain yang ditinggali: </label>
+                <input id="rumah" type="number" placeholder="Rumah">
+            </div>
+            
+            <div class="input-box">
+                <label >Total Harga Semua Kendaraan: </label>
+                <input id="kendaraan" type="number" placeholder="Harga Kendaraan">
+            </div>
+
+            <div class="input-box">
+                <label >Isi Tabungan: </label>
+                <input id="tabungan" type="number" placeholder="Isi Tabungan">
+            </div>
+
+            <div class="input-box">
+                <label >Harga Emas: </label>
+                <input id="emas" type="number" placeholder="Gram Emas">
+            </div>
+
+            <div class="input-box">
+                <label >Piutang: </label>
+                <input id="Piutang" type="number" placeholder="Piutang">
+            </div>
+
+            <div class="input-box">
+                <label >Hutang: </label>
+                <input id="hutang" type="number" placeholder="Hutang">
+            </div>
+        </div>
+        
+        <div id="hasil-container" style="display: none;">
+                <p id="teks-hasil"></p>
+        </div>
+        <button id="hitung" onclick="calculate()">Hitung Zakat</button>
+        <button id="return-button" style="display: none;" onclick="resetForm()">Return</button>
+    </div>
+
+    <script src="main.js"></script>
+    
+</body>
+</html>

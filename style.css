@@ -1,0 +1,106 @@
+body{
+    margin: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: hsl(0%, 0%, 10%);
+}
+
+#calculator {
+    font-family: Arial, sans-serif;
+    padding: 10px;
+    background-color: hsl(0, 0%, 15%);
+    border-radius: 15px;
+    max-width: 600px;
+    overflow: hidden;
+    color: white   ;
+}
+
+#rincianzakat {
+    width: 100%;
+    border: none;
+    background-color: hsl(0, 0%, 20%);
+    color: white;
+    font-size: 5rem;
+    text-align: left;
+}
+
+.input-box {
+    display: flex;
+    flex-direction: column; /* Label di atas, Input di bawah */
+    align-items: flex-start;
+    margin-bottom: 15px;    /* Jarak antar kolom input */
+}
+
+.input-box label {
+    font-size: 14px;
+    color: #4caf50;         /* Warna hijau biar senada */
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+/* Menargetkan semua input di dalam kalkulator */
+#calculator input {
+    width: 80%;            /* Lebar kotak agar tidak terlalu mentok */
+    padding: 12px;         /* Memberi ruang di dalam kotak */
+    margin: 10px 5%;       /* Memberi jarak antar kotak */
+    border-radius: 8px;    /* Membuat sudut membulat */
+    border: 2px solid #444;/* Garis pinggir tipis */
+    background-color: #222;/* Warna background kotak lebih gelap */
+    color: white;          /* Warna teks input */
+    font-size: 1rem;
+    outline: none;         /* Menghilangkan garis biru default browser */
+    transition: 0.7s;      /* Efek halus saat diklik */
+}
+
+/* Efek saat textbox diklik (fokus) */
+#calculator input:focus {
+    border-color: #4caf50; /* Berubah jadi hijau saat diklik */
+    box-shadow: 0 0 10px rgba(76, 175, 80, 0.3);
+}
+
+input::-webkit-inner-spin-button,
+input::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+
+#hitung {
+    width: 100%;
+    padding: 15px;
+    font-size: 1.5rem;
+    border-radius: 8px;
+    background-color: hsl(0, 0%, 30%);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+#return-button {
+    width: 100%;
+    padding: 25px;
+    font-size: 1.5rem;
+    border-radius: 8px;
+    background-color: hsl(0, 0%, 30%);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+#hasil-container {
+    margin-top: 20px;
+    font-size: 1.5rem;
+    padding: 15px;
+    background-color: hsl(0, 0%, 25%);
+    border-radius: 8px;
+}
+
+#hitung:hover {
+    background-color: hsl(0, 0%, 40%);
+}
+
+#hitung:active {
+    background-color: hsl(0, 0%, 50%);
+}
